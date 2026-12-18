@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-sans: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle atmospheric travel background pattern */
+.bg-travel-canvas {
+  background-color: #f8faff;
+  background-image:
+    radial-gradient(at 10% 5%, rgba(59, 130, 246, 0.11) 0px, transparent 48%),
+    radial-gradient(at 88% 12%, rgba(139, 92, 246, 0.11) 0px, transparent 45%),
+    radial-gradient(at 50% 85%, rgba(96, 165, 250, 0.08) 0px, transparent 52%);
+}
+
+.bg-hero-mesh {
+  background-image:
+    radial-gradient(circle at 18% 22%, rgba(37, 99, 235, 0.18), transparent 45%),
+    radial-gradient(circle at 82% 18%, rgba(124, 58, 237, 0.16), transparent 44%),
+    linear-gradient(135deg, #f0f5ff 0%, #f5f3ff 52%, #ffffff 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

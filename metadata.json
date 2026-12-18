@@ -1,0 +1,6 @@
+{
+  "name": "TripMate AI",
+  "description": "Your Smart AI Travel Companion — Intelligent multi-agent travel planning, itinerary generation, flight and hotel research, and INR budget analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
